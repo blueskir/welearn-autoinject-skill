@@ -1,7 +1,7 @@
 ---
 name: courseware-scope-toolkit
 description: Drive AngularJS courseware exercise pages (fill blanks, choose options, submit) through the page's own scope tree. Use when the user asks to complete, answer, solve or submit exercises on a courseware/e-learning page rendered inside an iframe, or when a page exposes an AngularJS app with exercise widgets.
-version: 0.2.0
+version: 1.0.0
 ---
 
 # Courseware Scope Toolkit — Agent Skill
