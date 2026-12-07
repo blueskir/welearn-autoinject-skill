@@ -1,0 +1,41 @@
+{
+  "name": "courseware-scope-toolkit",
+  "version": "0.2.0",
+  "description": "Drive AngularJS courseware exercises programmatically: read item models from the scope tree, write answers through $apply, verify against the page's own live grading — with an agent-safe command layer (never throws, bounded payloads, next-step hints).",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "angularjs",
+    "automation",
+    "browser-automation",
+    "courseware",
+    "e-learning",
+    "scope",
+    "testing"
+  ],
+  "files": [
+    "src",
+    "dist",
+    "docs",
+    "skill",
+    "README.md",
+    "LICENSE"
+  ],
+  "main": "src/index.js",
+  "module": "src/index.js",
+  "unpkg": "dist/courseware-scope.iife.js",
+  "jsdelivr": "dist/courseware-scope.iife.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./dist/courseware-scope.iife.js": "./dist/courseware-scope.iife.js",
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node scripts/build.mjs && node test/run.mjs",
+    "check": "node scripts/build.mjs --check-only"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
