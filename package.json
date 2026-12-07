@@ -1,6 +1,6 @@
 {
   "name": "courseware-scope-toolkit",
-  "version": "0.2.0",
+  "version": "1.0.0",
   "description": "Drive AngularJS courseware exercises programmatically: read item models from the scope tree, write answers through $apply, verify against the page's own live grading — with an agent-safe command layer (never throws, bounded payloads, next-step hints).",
   "type": "module",
   "license": "MIT",
