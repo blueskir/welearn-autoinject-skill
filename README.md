@@ -6,6 +6,7 @@
 # 功能介绍
 这个skill可以让agent快速了解如何填入答案
 # 使用说明
+建议将这个项目的网址发送给你的agent,让你的Agent来阅读。
 这个仓库只是一个说明，告诉agent在对应网站上该如何操作。而agent操作的能力需要使用者提供，这个版本是
 基于browser-skill (https://github.com/Tencent/BrowserSkill) 运行的，欢迎提供更多基于其它browserskill
 或computer-use插件的版本。在使用过程中，可能仍然需要使用者指导agent的持续完成。
